@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="hi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#11683f" />
+    <meta
+      name="description"
+      content="AgriSense – Smart Farming. Better Decisions. Explore crop comparisons, sample mandi prices, weather and your farming plan."
+    />
+    <title>AgriSense – Smart Farming. Better Decisions.</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/brand.svg" />
+    <link rel="preload" href="assets/fonts/Noto.woff" as="font" type="font/woff" crossorigin />
+    <link rel="preload" href="assets/fonts/Manrope.woff" as="font" type="font/woff" crossorigin />
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- Classic deferred scripts also work when index.html is opened from disk. -->
+    <script defer src="js/translations.js"></script>
+    <script defer src="js/data.js"></script>
+    <script defer src="js/icons.js"></script>
+    <script defer src="js/charts.js"></script>
+    <script defer src="js/app.js"></script>
+  </head>
+  <body>
+    <a href="#main" id="skip" class="skip">मुख्य सामग्री</a>
+    <div id="shade" data-action="close" hidden></div>
+    <aside id="sidebar">
+      <a class="brand" href="#home" lang="en">
+        <img width="43" height="45" src="assets/icons/brand.svg" alt="" />
+        <span>Agri<span>Sense</span><small>Smart Farming. Better Decisions.</small></span>
+      </a>
+      <nav id="navigation"></nav>
+      <div class="landscape" aria-hidden="true"></div>
+      <div id="side-profile"></div>
+    </aside>
+    <div class="shell">
+      <header id="topbar"></header>
+      <main id="main" tabindex="-1"></main>
+    </div>
+    <div id="popover" hidden></div>
+    <dialog id="dialog" aria-labelledby="modal-heading"></dialog>
+    <div id="toast" role="status" aria-live="polite" hidden></div>
+    <noscript>AgriSense के लिए JavaScript चालू करें। Please enable JavaScript to use AgriSense.</noscript>
+  </body>
+</html>
